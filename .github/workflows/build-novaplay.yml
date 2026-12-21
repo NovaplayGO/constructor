@@ -104,7 +104,7 @@ jobs:
           git config --global user.name "NovaPlay Bot"
           git config --global user.email "bot@novaplay.py"
           git add apks/$APK_NAME json/
-          git pull origin main --rebase || true
+          git pull origin main --rebase --autostash || true
           git diff --quiet && git diff --staged --quiet || (git commit -m "ACTUALIZADO DESDE CONSTRUCTOR [skip ci]" && git push origin main)
 
       - name: Checkout NovaApps repository and Sync app_data.json
@@ -141,5 +141,5 @@ jobs:
           git config --global user.name "NovaPlay Bot"
           git config --global user.email "bot@novaplay.py"
           git add app_data.json
-          git pull origin main --rebase || true
+          git pull origin main --rebase --autostash || true
           git diff --quiet && git diff --staged --quiet || (git commit -m "ACTUALIZADO DESDE CONSTRUCTOR" && git push origin main)
