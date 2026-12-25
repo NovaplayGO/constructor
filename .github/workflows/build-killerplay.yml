@@ -10,7 +10,7 @@ jobs:
       - name: Checkout Killerplay_code
         uses: actions/checkout@v4
         with:
-          repository: 'NovaplayGO/killerplay_code'
+          repository: 'NovaplayGO/Novaplay_code'
           token: ${{ secrets.GH_PAT || github.token }}
 
       - name: Set up JDK 17
